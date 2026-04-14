@@ -1,0 +1,11 @@
+{
+  "name": "my-project",
+  "version": "1.0.0",
+  "description": "Utility-based JavaScript project for automating daily workflows",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "author": "Bhawanishanker22",
+  "license": "MIT"
+}
